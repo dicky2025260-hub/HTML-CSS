@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WarTol</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+        }
+
+        .container {
+            width: 700px;
+            margin: auto;
+            border: 1px solid #555;
+            background-color: white;
+        }
+
+        header {
+            height: 90px;
+            background-color: #0077FF;
+            color: white;
+            padding: 12px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 2px 0 0;
+            font-size: 10px;
+        }
+
+       
+        nav {
+            height: 42px;
+            background-color: #8AC0FF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background-color: #B8D9FF;
+            padding: 7px 18px;
+            border-radius: 2px;
+            font-size: 11px;
+        }
+
+        nav a:hover {
+            background-color: #B8D9FF;
+        }
+
+        
+        .hero {
+            width: 100%;
+            height: 190px;
+            overflow: hidden;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+       
+        .pemesanan {
+            margin: 8px;
+            border: 1px solid #555;
+            padding-bottom: 10px;
+        }
+
+        .pemesanan h2 {
+            margin: 0;
+            padding: 8px;
+            background-color: #0077FF;
+            color: white;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .pemesanan p {
+            margin: 10px;
+        }
+
+        .pemesanan button {
+            margin-left: 10px;
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+
+        .pemesanan button:hover {
+            background-color: darkgreen;
+        }
+
+       
+        article {
+            margin: 8px;
+            border: 1px solid #555;
+            padding: 20px 10px 10px;
+            min-height: 350px;
+        }
+
+        article h2 {
+            text-align: center;
+            color: #0062D1;
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        .tanggal {
+            text-align: right;
+            font-size: 9px;
+            margin-bottom: 10px;
+        }
+
+        article img {
+            width: 280px;
+            height: 170px;
+            object-fit: cover;
+            display: block;
+            margin: auto;
+        }
+
+        article p {
+            text-align: justify;
+            line-height: 1.5;
+            margin: 10px;
+        }
+
+        
+        .selengkapnya {
+            background-color: #ffb000;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+
+        .selengkapnya:hover {
+            background-color: #e09b00;
+        }
+
+        
+        footer {
+            background-color: #0077FF
+;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <h1>WartOI</h1>
+            <p>Warteg Online untuk kita semua</p>
+        </header>
+
+        <!-- NAVIGASI -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Akun</a>
+            <a href="#">Store</a>
+        </nav>
+
+        <!-- GAMBAR UTAMA -->
+        <div class="hero">
+            <img 
+                src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1200&q=80"
+                alt="Makanan WarTol">
+        </div>
+
+        <!-- PEMESANAN -->
+        <section class="pemesanan">
+
+            <h2>Pemesanan</h2>
+
+            <p>
+                Isi form pemesanan dengan mengklik tombol dibawah ini
+            </p>
+
+            <button onclick="alert('Silakan melakukan pemesanan!')">
+                Pesan
+            </button>
+
+        </section>
+
+        <!-- ARTIKEL -->
+        <article>
+
+            <h2><mark style="background-color: skyblue;">Sate WarTol</mark></h2>
+
+            <div class="tanggal">
+                Senin, 02 Oktober 2026
+            </div>
+
+            <img 
+                src="https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=700&q=80"
+                alt="Sate WarTol">
+
+            <p>
+                Sate khas <b>WarTol</b> adalah sate khas yang dibuat dengan <u>
+                bumbu 
+                campuran terbaik</u> di seluruh Indonesia. Dengan cita rasa yang 
+                mengandung rasa   <mark style="background-color: lightblue;">asin, manis, dan bakar</mark> akan membuat lidah 
+                penikmatnya menjadi ketagihan.
+            </p>
+
+            <p>
+                Sate ini dibuat menggunakan <b>daging pilihan</b> yang berkualitas 
+                dan bumbu khas <u>WarTol</u> sehingga menghasilkan rasa yang   <mark style="background-color: lightblue;">lezat 
+                dan nikmat</mark>. Sate sangat cocok dinikmati bersama <b>keluarga 
+                maupun teman.</b>
+            </p>
+
+            <button class="selengkapnya">
+                Lihat selengkapnya...
+            </button>
+
+        </article>
+        <hr>
+
+<h3 align="center">Hubungi Kami</h3>
+
+<p align="center">
+    📍 Alamat: Jl. Contoh No. 10<br>
+    📞 Telepon: 0812-3456-7890<br>
+    📧 Email: wartol@gmail.com
+</p>
+<p align="center">
+    Rating: <b>🌟🌟🌟🌟🌟</b> 
+    <mark style="background-color: lightblue;">4.9/5</mark>
+</p>
+        <!-- FOOTER -->
+        <footer>
+            Copyright © WarTol | Informatika
+        </footer>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Informatika Dicky</title>
+ <link rel="icon" href="https://lh3.googleusercontent.com/d/16K8RXdfXDiyrZo6noJQmEyWWH1MWmT9f">
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #2878c7;
+            color: white;
+            padding: 20px;
+        }
+
+        .isi {
+            background-color: white;
+            width: 85%;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px 20px;
+        }
+
+        .tombol {
+            background-color: #2878c7;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            margin: 10px;
+            display: inline-block;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .tombol:hover {
+            background-color: #165b9e;
+        }
+
+        footer {
+            background-color: #2878c7;
+            color: white;
+            padding: 15px;
+        }
+
+        .halaman {
+            display: none;
+            text-align: left;
+        }
+
+        .halaman.aktif {
+            display: block;
+        }
+
+        .kembali {
+            display: inline-block;
+            background-color: #2878c7;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+
+        .wartol {
+            max-width: 700px;
+            margin: auto;
+            border: 1px solid #555;
+            background: white;
+        }
+
+        .wartol-header {
+            background: #0077FF;
+            color: white;
+            padding: 15px 20px;
+        }
+
+        .wartol-header h1 {
+            margin: 0;
+        }
+
+        .wartol nav {
+            background: #8AC0FF;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .wartol nav a {
+            color: white;
+            background: #5B9DE5;
+            text-decoration: none;
+            padding: 8px 14px;
+            display: inline-block;
+            margin: 3px;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .pemesanan {
+            margin: 8px;
+            border: 1px solid #555;
+            padding-bottom: 10px;
+        }
+
+        .pemesanan h2 {
+            background: #0077FF;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            margin: 0;
+        }
+
+        .pemesanan p {
+            padding: 0 10px;
+        }
+
+        .pemesanan button {
+            margin-left: 10px;
+            background: green;
+            color: white;
+            border: none;
+            padding: 7px 15px;
+            cursor: pointer;
+        }
+
+        .wartol article {
+            margin: 8px;
+            border: 1px solid #555;
+            padding: 20px 10px;
+        }
+
+        .wartol article h2 {
+            color: #0062D1;
+            text-align: center;
+        }
+
+        .wartol article img {
+            width: 280px;
+            max-width: 100%;
+            height: 170px;
+            object-fit: cover;
+            display: block;
+            margin: auto;
+        }
+
+        .wartol article p {
+            text-align: justify;
+            line-height: 1.5;
+            margin: 10px;
+        }
+
+        .selengkapnya {
+            background: #ffb000;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+
+        .wartol-footer {
+            background: #0077FF;
+            color: white;
+            padding: 12px;
+            text-align: center;
+        }
+
+   
+        .kampus {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .kampus-header {
+            background: linear-gradient(135deg, #064e3b, #10b981);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        .kampus nav {
+            background: #065f46;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 5;
+        }
+
+        .kampus nav a {
+            display: inline-block;
+            color: white;
+            background: #047857;
+            padding: 8px 12px;
+            text-decoration: none;
+            border-radius: 20px;
+            margin: 3px;
+            font-size: 13px;
+        }
+
+        .kampus article {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 6px solid #10b981;
+            border-radius: 12px;
+        }
+
+        .kampus article h2 {
+            color: #047857;
+            margin-top: 0;
+        }
+
+        .kampus article p {
+            text-align: justify;
+            line-height: 1.7;
+        }
+
+        .info {
+            background: #ecfdf5;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .kampus iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .kampus .atas {
+            display: inline-block;
+            background: #059669;
+            color: white;
+            text-decoration: none;
+            padding: 9px 15px;
+            border-radius: 7px;
+            margin-top: 15px;
+        }
+
+        .kampus-footer {
+            background: #064e3b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .isi {
+                width: 95%;
+            }
+
+            .kampus article {
+                padding: 15px;
+            }
+
+            .kampus iframe {
+                height: 250px;
+            }
+        }
+    </style>
+ 
+</head>
+
+<body>
+
+
+<div id="home" class="halaman aktif">
+
+    <header>
+        <h2 align= center>WEBSITE INFORMATIKA</h2>
+    </header>
+
+    <div class="isi">
+
+        <h2 align= center>Selamat Datang</h2>
+        <p>Website Hasil Tugas Informatika</p>
+
+        <hr>
+
+        <p>Nama : Dicky Chandra</p>
+        <p>Kelas : 11F9</p>
+        <p>Absen : 09</p>
+
+        <hr>
+
+        <h3>Pilih Website</h3>
+        <p>Silakan pilih website yang ingin kamu kunjungi.</p>
+
+        <button class="tombol" onclick="bukaHalaman('wartol')">
+            WarTol
+        </button>
+
+        <button class="tombol" onclick="bukaHalaman('kampus')">
+            Vlog Kampus
+        </button>
+
+    </div>
+
+    <footer>
+        <p align= center>Dicky Chandra - 11F9 - 09</p>
+    </footer>
+
+</div>
+
+
+
+<div id="wartol" class="halaman">
+
+    <div class="wartol">
+
+        <div class="wartol-header">
+            <h1>WarTol</h1>
+            <p>Warteg Online untuk kita semua</p>
+        </div>
+
+        <nav>
+            <a href="#" onclick="bukaHalaman('home'); return false;">Home</a>
+            <a href="#menu-wartol">Menu</a>
+            <a href="#kontak-wartol">Kontak</a>
+            <a href="#pesan-wartol">Store</a>
+        </nav>
+
+        <div class="hero">
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1200&q=80"
+                 alt="Makanan WarTol">
+        </div>
+
+        <section class="pemesanan" id="pesan-wartol">
+            <h2>Pemesanan</h2>
+            <p>Isi form pemesanan dengan mengklik tombol di bawah ini.</p>
+            <button onclick="alert('Silakan melakukan pemesanan!')">
+                Pesan
+            </button>
+        </section>
+
+        <article id="menu-wartol">
+
+            <h2>
+                <mark style="background-color: skyblue;">Sate WarTol</mark>
+            </h2>
+
+            <p style="text-align:right; font-size:10px;">
+                Senin, 02 Oktober 2026
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=700&q=80"
+                 alt="Sate WarTol">
+
+            <p>
+                Sate khas <b>WarTol</b> adalah sate khas yang dibuat dengan
+                <u>bumbu campuran terbaik</u> di seluruh Indonesia.
+                Dengan cita rasa yang mengandung rasa
+                <mark style="background-color: lightblue;">asin, manis, dan bakar</mark>
+                akan membuat lidah penikmatnya menjadi ketagihan.
+            </p>
+
+            <p>
+                Sate ini dibuat menggunakan <b>daging pilihan</b> yang
+                berkualitas dan bumbu khas <u>WarTol</u> sehingga menghasilkan
+                rasa yang <mark style="background-color: lightblue;">lezat dan nikmat</mark>.
+                Sate sangat cocok dinikmati bersama
+                <b>keluarga maupun teman.</b>
+            </p>
+
+            <button class="selengkapnya"
+                onclick="alert('Terima kasih sudah membaca tentang Sate WarTol!')">
+                Lihat selengkapnya...
+            </button>
+
+        </article>
+
+        <div id="kontak-wartol" style="text-align:center; padding:15px;">
+            <h3>Hubungi Kami</h3>
+            <p>
+                📍 Alamat: Jl. Contoh No. 10<br>
+                📞 Telepon: 0812-3456-7890<br>
+                📧 Email: wartol@gmail.com
+            </p>
+            <p>
+                Rating: 🌟🌟🌟🌟🌟
+                <mark style="background-color: lightblue;">4.9/5</mark>
+            </p>
+        </div>
+
+        <div class="wartol-footer">
+            Copyright © WarTol | Informatika
+        </div>
+
+    </div>
+
+    <p style="text-align:center;">
+        <button class="tombol" onclick="bukaHalaman('home')">
+            ← Kembali ke Halaman Utama
+        </button>
+    </p>
+
+</div>
+
+
+
+<div id="kampus" class="halaman">
+
+    <div class="kampus">
+
+        <div class="kampus-header">
+            <h1>🎓 PROFIL 5 KAMPUS PILIHAN</h1>
+            <p>Mengenal perguruan tinggi dan peluang pendidikan masa depan</p>
+        </div>
+
+        <nav>
+            <a href="#" onclick="bukaHalaman('home'); return false;">Home</a>
+            <a href="#binus">BINUS</a>
+            <a href="#uph">UPH</a>
+            <a href="#monash">Monash Malaysia</a>
+            <a href="#umn">UMN</a>
+            <a href="#ubaya">UBAYA</a>
+        </nav>
+
+        <article id="binus">
+            <h2>1. BINUS University</h2>
+
+            <p>
+                BINUS University merupakan perguruan tinggi swasta di Indonesia
+                yang dikenal dengan program pendidikan di bidang teknologi,
+                bisnis, desain, dan ilmu komputer. BINUS mengembangkan pembelajaran
+                yang menghubungkan teori dengan praktik serta dunia industri.
+            </p>
+
+            <div class="info">
+                <b>Keunggulan:</b> teknologi, bisnis, kreativitas,
+                inovasi, dan hubungan dengan industri.
+            </div>
+
+            <h3>Video Vlog Stand Kampus</h3>
+
+            <iframe src="https://drive.google.com/file/d/1r8jCvrPlo3NzzLle7nqjFiMOHlYZlFRo/preview"
+                allow="autoplay" allowfullscreen></iframe>
+
+            <a class="atas" href="#top">↑ Kembali ke Atas</a>
+        </article>
+
+
+        <article id="uph">
+            <h2>2. Universitas Pelita Harapan (UPH)</h2>
+
+            <p>
+                Universitas Pelita Harapan adalah perguruan tinggi swasta yang
+                menyediakan beragam program studi, termasuk bisnis, hukum,
+                komunikasi, teknologi, dan kesehatan. UPH menekankan pendidikan
+                akademik serta pengembangan karakter mahasiswa.
+            </p>
+
+            <div class="info">
+                <b>Keunggulan:</b> pilihan program studi yang beragam,
+                pengembangan karakter, dan fasilitas pembelajaran.
+            </div>
+
+            <h3>Video Vlog Stand Kampus</h3>
+
+            <iframe src="https://drive.google.com/file/d/1go2avUQVoahFjtOrY-yh6CEYJk-Tezcg/preview"
+                allow="autoplay" allowfullscreen></iframe>
+
+            <a class="atas" href="#top">↑ Kembali ke Atas</a>
+        </article>
+
+
+        <article id="monash">
+            <h2>3. Monash University Malaysia</h2>
+
+            <p>
+                Monash University Malaysia merupakan kampus internasional yang
+                berada di Malaysia dan merupakan bagian dari Monash University.
+                Kampus ini menawarkan pengalaman pendidikan internasional dengan
+                berbagai bidang studi, termasuk bisnis, teknik, teknologi,
+                dan ilmu kesehatan.
+            </p>
+
+            <div class="info">
+                <b>Keunggulan:</b> lingkungan internasional,
+                pembelajaran berbasis riset, dan pengalaman lintas budaya.
+                Informasi ini merujuk pada Monash University Malaysia,
+                bukan SUN Education sebagai penyedia konsultasi pendidikan.
+            </div>
+
+            <h3>Video Vlog Stand Kampus</h3>
+
+            <iframe src="https://drive.google.com/file/d/1sgy-pCfaxqzGz0_BtU3iBdiYw-aQXQqz/preview"
+                allow="autoplay" allowfullscreen></iframe>
+
+            <a class="atas" href="#top">↑ Kembali ke Atas</a>
+        </article>
+
+
+        <article id="umn">
+            <h2>4. Universitas Multimedia Nusantara (UMN)</h2>
+
+            <p>
+                Universitas Multimedia Nusantara adalah perguruan tinggi swasta
+                di Indonesia yang berfokus pada bidang teknologi informasi,
+                komunikasi, desain, bisnis, dan industri kreatif. UMN mendorong
+                mahasiswa untuk mengembangkan kemampuan digital dan kreativitas.
+            </p>
+
+            <div class="info">
+                <b>Keunggulan:</b> teknologi digital, multimedia,
+                komunikasi, desain, dan industri kreatif.
+            </div>
+
+            <h3>Video Vlog Stand Kampus</h3>
+
+            <iframe src="https://drive.google.com/file/d/1b83u7CW-DAL82TH1gTuqtePQcf_BH83U/preview"
+                allow="autoplay" allowfullscreen></iframe>
+
+            <a class="atas" href="#top">↑ Kembali ke Atas</a>
+        </article>
+
+
+        <article id="ubaya">
+            <h2>5. Universitas Surabaya (UBAYA)</h2>
+
+            <p>
+                Universitas Surabaya atau UBAYA adalah perguruan tinggi swasta
+                di Surabaya yang menyediakan berbagai program studi, antara lain
+                farmasi, bisnis, psikologi, hukum, dan teknik. UBAYA mendukung
+                pembelajaran akademik, penelitian, serta pengembangan keterampilan
+                mahasiswa.
+            </p>
+
+            <div class="info">
+                <b>Keunggulan:</b> pilihan bidang studi yang beragam,
+                kegiatan akademik, penelitian, dan pengembangan keterampilan.
+            </div>
+
+            <h3>Video Vlog Stand Kampus</h3>
+
+            <iframe src="https://drive.google.com/file/d/19ducrDe115yhPWIIis4SIe4UQMxbxIQK/preview"
+                allow="autoplay" allowfullscreen></iframe>
+
+            <a class="atas" href="#top">↑ Kembali ke Atas</a>
+        </article>
+
+        <div class="kampus-footer">
+            <p><b>-Dicky Chandra / 11F9 / 09-</b></p>
+            <p>Belajar, Berkembang, dan Meraih Masa Depan</p>
+        </div>
+
+    </div>
+
+    <p style="text-align:center;">
+        <button class="tombol" onclick="bukaHalaman('home')">
+            ← Kembali ke Halaman Utama
+        </button>
+    </p>
+
+</div>
+
+
+<script>
+    function bukaHalaman(nama) {
+
+        // Sembunyikan semua halaman
+        document.querySelectorAll('.halaman').forEach(function(halaman) {
+            halaman.classList.remove('aktif');
+        });
+
+        // Tampilkan halaman yang dipilih
+        document.getElementById(nama).classList.add('aktif');
+
+        // Kembali ke bagian paling atas
+        window.scrollTo(0, 0);
+    }
+</script>
+
+</body>
+</html>

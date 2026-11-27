@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Dicky Chandra</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .biodata-container {
+            width: 900px;
+            margin: 40px auto;
+            padding: 25px 45px 30px;
+            background-color: #5EBCF7;
+            border: 1px solid #ddd;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .title h1 {
+            margin: 0;
+            color: #3c8037;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        .title .line {
+            width: 280px;
+            height: 3px;
+            background-color: red;
+            margin: 8px auto 15px;
+        }
+
+        .biodata {
+            display: flex;
+            border: 2px solid #9cae9b;
+        }
+
+        .photo {
+            width: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+            border-right: 2px solid #9cae9b;
+        }
+
+        .photo img {
+            width: 150px;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .data {
+            flex: 1;
+        }
+
+        .row {
+            display: flex;
+            min-height: 31px;
+            border-bottom: 1px solid #9cae9b;
+        }
+
+        .row:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            width: 150px;
+            padding: 7px 10px;
+            font-size: 13px;
+            border-right: 1px solid #9cae9b;
+        }
+
+        .value {
+            flex: 1;
+            padding: 7px 10px;
+            font-size: 13px;
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 18px;
+        }
+
+        .section {
+            text-align: center;
+        }
+
+        .section h2 {
+            margin: 0 0 8px;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #795548;
+            text-decoration: underline;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: white;
+            border: 2px solid #888;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+
+        @media (max-width: 950px) {
+            .biodata-container {
+                width: 95%;
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .biodata {
+                flex-direction: column;
+            }
+
+            .photo {
+                width: 100%;
+                border-right: none;
+                border-bottom: 2px solid #9cae9b;
+            }
+
+            .row {
+                flex-direction: column;
+            }
+
+            .label {
+                width: 100%;
+                border-right: none;
+            }
+
+            .bottom {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="biodata-container">
+
+        <div class="title">
+            <h1>BIODATA DIRI</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="biodata">
+
+<div class="photo">
+    <img src="https://lh3.googleusercontent.com/d/1Qrtvs89QhW7phga8PZCE0o0FVP-lo7Ng" alt="Foto Saya">
+</div>
+
+            <div class="data">
+
+                <div class="row">
+                    <div class="label"><b>Nama Lengkap</b></div>
+                    <div class="value">Dicky Chandra</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Nama Panggilan</b></div>
+                    <div class="value">Dicky</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Tempat, Tanggal Lahir</b></div>
+                    <div class="value">Pontianak, 5 Januari 2010</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Umur</b></div>
+                    <div class="value">16 tahun</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Jenis Kelamin</b></div>
+                    <div class="value">Laki-laki</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Golongan Darah</b></div>
+                    <div class="value">A+</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Agama</b></div>
+                    <div class="value">Kristen</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Alamat</b></div>
+                    <div class="value">Jln Veteran</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Status</b></div>
+                    <div class="value">Siswa SMA</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Pekerjaan</b></div>
+                    <div class="value"><i>Web Developer</i> </div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Kewarganegaraan</b></div>
+                    <div class="value">Indonesia</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Riwayat</b></div>
+                    <div class="value">SMA Santu Petrus Pontianak (Kelas 11 — Sedang Menempuh)</div>
+                </div>
+
+                <div class="row">
+                    <div class="label"><b>Status Tambahan</b></div>
+                    <div class="value"><i>Freelancer</i></div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="bottom">
+
+            <div class="section">
+                <h2>SKILL</h2>
+
+                <div class="icons">
+                    <div class="icon">🏀</div>
+                    <div class="icon">🎨</div>
+                    <div class="icon">🎻</div>
+                    <div class="icon">👨‍💻</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>CONTACT PERSON</h2>
+
+                <div class="icons">
+                    <img src="https://toppng.com/uploads/preview/logo-instagram-116587966427mvdfvahmo.png" alt="Logo" class="icon">
+                 <div class="icons">
+                    <img src="https://png.pngtree.com/png-clipart/20200721/original/pngtree-gmail-logo-png-png-image_4868140.jpg" class="icon">
+                <div class="icons">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/3840px-WhatsApp.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" class="icon">
+                <div class="icons">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Facebook_f_logo_%282019%29.svg/960px-Facebook_f_logo_%282019%29.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" class="icon">
+  
+                    
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
